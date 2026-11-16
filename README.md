@@ -2,18 +2,18 @@
 
 > A clean, developer-oriented task management web application designed as an interactive hands-on guide for learning **Git**, **GitHub collaboration**, branching workflows, Pull Requests, and code reviews.
 
-[![Live Demo](https://img.shields.io/badge/demo-live%20preview-2ea043?style=for-the-badge&logo=githubpages&logoColor=white)](https://tusharrr0302.github.io/How-To-collaborate/)
+[![Live Demo](https://img.shields.io/badge/demo-live%20preview-2ea043?style=for-the-badge&logo=githubpages&logoColor=white)](https://nodviking.github.io/How-To-collaborate/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=for-the-badge)](CONTRIBUTING.md)
 [![Vanilla JS](https://img.shields.io/badge/vanilla-ES6%2B%20Modules-f7df1e?style=for-the-badge&logo=javascript&logoColor=black)](js/)
-[![Open Issues](https://img.shields.io/github/issues/tusharrr0302/How-To-collaborate?style=for-the-badge&color=2f81f7)](https://github.com/tusharrr0302/How-To-collaborate/issues)
+[![Open Issues](https://img.shields.io/github/issues/nodviking/How-To-collaborate?style=for-the-badge&color=2f81f7)](https://github.com/nodviking/How-To-collaborate/issues)
 
 ---
 
 ## 🌐 Live Interactive Demo
 
 Experience DevBoard directly in your browser without any installation:  
-👉 **[Launch Live Demo](https://tusharrr0302.github.io/How-To-collaborate/)**
+👉 **[Launch Live Demo](https://nodviking.github.io/How-To-collaborate/)**
 
 ---
 
@@ -270,4 +270,4 @@ Distributed under the **MIT License**. See [LICENSE](LICENSE) for more informati
  
 ---
  
-**DevBoard** — Maintained by [@tusharrr0302](https://github.com/tusharrr0302). Happy collaborating! 🚀
+**DevBoard** — Maintained by [@nodviking](https://github.com/nodviking). Happy collaborating! 🚀

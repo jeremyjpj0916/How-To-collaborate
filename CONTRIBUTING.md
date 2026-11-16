@@ -45,7 +45,7 @@ cd How-To-collaborate
 Keep your fork synchronized with the original repository by adding an `upstream` remote:
 
 ```bash
-git remote add upstream https://github.com/tusharrr0302/How-To-collaborate.git
+git remote add upstream https://github.com/nodviking/How-To-collaborate.git
 git remote -v
 ```
 
